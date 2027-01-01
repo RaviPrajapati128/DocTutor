@@ -1,0 +1,10 @@
+streamlit>=1.40
+python-dotenv
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+pypdf
+python-docx
+numpy
